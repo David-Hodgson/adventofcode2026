@@ -1,0 +1,14 @@
+#include <vector>
+#include <string>
+
+namespace Util{
+	namespace File{
+		std::vector<std::string> readFileAsListOfStrings(std::string);
+
+		std::string readFileAsString(std::string);
+	}
+
+	namespace String{
+		std::vector<std::string> split(std::string, char);
+	}
+}
