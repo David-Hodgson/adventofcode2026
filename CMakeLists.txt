@@ -8,5 +8,6 @@ target_sources(AoC2026
 	PRIVATE
 		aoc2026.cpp
 		dayone.cpp
+		daytwo.cpp
 		util.cpp
 )
