@@ -64,7 +64,7 @@ namespace DayOne {
 
 		int total = stoi(topId1) * stoi(topId2) * stoi(topId3);
 
-		cout << "Total: " << total << "\n";
+		cout << "\t\t\tTotal: " << total << "\n";
 
 
 	}
@@ -123,7 +123,7 @@ namespace DayOne {
 
 		int total = stoi(topId1) * stoi(topId2) * stoi(topId3);
 
-		cout << "Total: " << total << "\n";
+		cout << "\t\t\tTotal: " << total << "\n";
 
 	}
 
