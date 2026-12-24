@@ -1,6 +1,7 @@
 #include <iostream>
 
 #include "dayone.hpp"
+#include "daytwo.hpp"
 
 using namespace std;
 
@@ -10,6 +11,6 @@ int main(){
 	cout << "Advent of Code 2026" << endl;
 
 	DayOne::dayone();
-
+	DayTwo::go();
 	
 }
