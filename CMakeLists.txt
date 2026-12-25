@@ -9,5 +9,6 @@ target_sources(AoC2026
 		aoc2026.cpp
 		dayone.cpp
 		daytwo.cpp
+		daythree.cpp
 		util.cpp
 )
