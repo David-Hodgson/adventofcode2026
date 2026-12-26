@@ -3,6 +3,7 @@
 #include "dayone.hpp"
 #include "daytwo.hpp"
 #include "daythree.hpp"
+#include "dayfour.hpp"
 
 using namespace std;
 
@@ -14,5 +15,5 @@ int main(){
 	DayOne::dayone();
 	DayTwo::go();
 	DayThree::go();
-	
+	DayFour::go();	
 }
